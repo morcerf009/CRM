@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+supabase
+python-dotenv
+phonenumbers
+pytz
+streamlit
+pandas
+plotly
+bcrypt
+python-jose[cryptography]
+python-multipart
+requests

@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.env
+
+# Streamlit
+.streamlit/
+
+# Logs
+*.log
+error_out.txt
+
+# IDE
+.vscode/
+.idea/
